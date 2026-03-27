@@ -1,0 +1,16 @@
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.Form1.resources
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.csproj.GenerateResource.cache
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.AssemblyInfoInputs.cache
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.AssemblyInfo.cs
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.csproj.CoreCompileInputs.cache
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\bin\Debug\net6.0-windows7.0\prakt15_panarin.exe
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\bin\Debug\net6.0-windows7.0\prakt15_panarin.deps.json
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\bin\Debug\net6.0-windows7.0\prakt15_panarin.runtimeconfig.json
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\bin\Debug\net6.0-windows7.0\prakt15_panarin.dll
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\bin\Debug\net6.0-windows7.0\prakt15_panarin.pdb
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.dll
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\refint\prakt15_panarin.dll
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.pdb
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\prakt15_panarin.genruntimeconfig.cache
+C:\Users\шерстяной батат\Desktop\prakt15_panarin\prakt15_panarin\prakt15_panarin\obj\Debug\net6.0-windows7.0\ref\prakt15_panarin.dll
